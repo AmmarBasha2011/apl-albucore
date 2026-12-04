@@ -1,0 +1,20 @@
+{
+  "name": "albucore",
+  "package": "albucore",
+  "version": "1.0.0",
+  "title": "مكتبة albucore — مكتبة albucore للغة APL للغة APL",
+  "description": "مكتبة albucore للغة APL. كلمات عربية للغة APL تلف حزمة albucore.",
+  "entry": "albucore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "albucore"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "albucore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-albucore"
+}
