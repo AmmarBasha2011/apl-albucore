@@ -3,7 +3,7 @@
  "package": "albucore",
  "version": "1.0.0",
  "title": "مكتبة albucore للغة APL",
- "description": "مكتبة albucore للغة APL. كلمات عربية للغة APL تلف حزمة albucore.",
+ "description": "معالجة صور عالية الأداء بأسماء عربية: تحويلات الدفعات، والحفاظ على أبعاد القنوات، وأنواع الأشكال.",
  "entry": "albucore_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
