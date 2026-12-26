@@ -1,20 +1,21 @@
 {
- "name": "albucore",
- "package": "albucore",
- "version": "1.0.0",
- "title": "مكتبة albucore للغة APL",
- "description": "معالجة صور عالية الأداء بأسماء عربية: تحويلات الدفعات، والحفاظ على أبعاد القنوات، وأنواع الأشكال.",
- "entry": "albucore_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "albucore"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "albucore"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-albucore"
+  "name": "albucore",
+  "package": "albucore",
+  "version": "1.0.0",
+  "title": "مكتبة albucore للغة APL",
+  "description": "معالجة صور عالية الأداء بأسماء عربية: تحويلات الدفعات، والحفاظ على أبعاد القنوات، وأنواع الأشكال. opencv-python (~60 MB)",
+  "entry": "albucore_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "albucore",
+    "opencv-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "albucore"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-albucore"
 }
